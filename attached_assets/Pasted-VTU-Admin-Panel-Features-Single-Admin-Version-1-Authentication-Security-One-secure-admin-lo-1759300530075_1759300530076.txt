@@ -1,0 +1,152 @@
+VTU Admin Panel Features (Single Admin Version)
+🔐 1. Authentication & Security
+
+One secure admin login only (Super Admin).
+
+Strong password + Two-Factor Authentication (2FA).
+
+Full session tracking & activity logs.
+
+Option to change admin password from settings.
+
+📊 2. Dashboard (Financial & Operational Overview)
+
+Total Fundings (all user deposits).
+
+Total Expenses (all purchases by users).
+
+Profit = Fundings – Expenses.
+
+Expense breakdown by service: Airtime, Data, TV, Electricity, Others.
+
+Charts/graphs (daily, weekly, monthly trends).
+
+Highlights of top spenders and top resellers/API users.
+
+👤 3. User Management
+
+View all users (Normal, Reseller, API, Active, Suspended).
+
+Add users manually (create accounts directly from admin).
+
+Suspend/Unsuspend users (block/unblock without deleting).
+
+Delete users (soft delete recommended, hard delete only if no history).
+
+Edit user details (name, phone, email, role).
+
+Reset passwords.
+
+Fund/deduct wallets manually.
+
+View individual user’s:
+
+Wallet balance
+
+Funding history
+
+Transactions
+
+Login history
+
+💳 4. Wallet & Payment Management
+
+Monitor all wallet fundings (deposits).
+
+Multiple payment gateway support (Paystack, Flutterwave, Monnify, etc.).
+
+Manual funding approval/rejection.
+
+Refund failed transactions to wallet.
+
+Export wallet & funding records (CSV, Excel, PDF).
+
+📱 5. Service & Pricing Management
+
+Manage all services: Airtime, Data, TV, Electricity, Others.
+
+Fetch live prices from third-party APIs.
+
+Admin-controlled pricing (markup over API price).
+
+Manually override API prices.
+
+Define pricing tiers:
+
+Normal Users (standard)
+
+Resellers (discounted)
+
+API Users (special rates + API keys)
+
+Prices set by admin = prices reflected on user dashboards.
+
+🔄 6. Transaction Management
+
+View all transactions (successful, pending, failed).
+
+Filter by user, service, or date.
+
+Retry failed transactions.
+
+Approve/reject pending transactions.
+
+Process refunds instantly.
+
+Export transactions to Excel, PDF, CSV.
+
+📦 7. Packages & Roles (For Users)
+
+Normal User → pays standard pricing.
+
+Reseller → gets discounts.
+
+API User → API access + special pricing.
+
+Admin can move users between roles anytime.
+
+📈 8. Reports & Analytics
+
+Funding Reports (who funded, how much, via which method).
+
+Expense Reports (services breakdown).
+
+API Usage Reports (for API users).
+
+Profit/Loss statements (daily, weekly, monthly).
+
+Exportable reports (Excel, CSV, PDF).
+
+🛠️ 9. Support & Notifications
+
+Built-in ticketing system (customer complaints).
+
+Notifications to users (in-app, SMS, or email).
+
+Broadcast updates/promotions.
+
+Alerts when an API or service is down.
+
+⚙️ 10. Settings & Customization
+
+Manage 3rd-party API integrations (switch providers).
+
+Backup & restore database.
+
+Change admin login credentials.
+
+Edit website content (banners, FAQs, announcements).
+
+✅ In this setup, the single Super Admin has full control over:
+
+Users
+
+Transactions
+
+Pricing
+
+API integrations
+
+Reports
+
+No staff roles → just one login that manages everything.
